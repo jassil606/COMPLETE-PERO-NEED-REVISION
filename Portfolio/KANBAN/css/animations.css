@@ -1,0 +1,61 @@
+@keyframes boardFade{
+from{
+opacity:0;
+transform:translateY(12px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.column{
+animation:columnSlide .35s ease;
+}
+
+@keyframes columnSlide{
+from{
+opacity:0;
+transform:translateX(30px);
+}
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+.column-title{
+background:rgba(255,255,255,.15);
+padding:8px 12px;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:10px;
+}
+
+.task-preview{
+opacity:.75;
+font-size:12px;
+margin-top:6px;
+}
+
+.active-board{
+background: rgba(255,255,255,.18);
+border:1px solid rgba(255,255,255,.25);
+}
+
+.sidebar.collapsed{
+width:70px;
+padding:15px;
+}
+
+.sidebar.collapsed h2,
+.sidebar.collapsed h4,
+.sidebar.collapsed .board-item span{
+display:none;
+}
+
+.main.full{
+margin-left:90px;
+}
